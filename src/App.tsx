@@ -17,6 +17,9 @@ import {
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
+// New Logo URL from Google Drive
+const LOGO_URL = "https://drive.google.com/uc?export=view&id=1mGhOG193MQmXOaMqRg3R4NjEfShdwVfl";
+
 export default function App() {
   return (
     <div className="min-h-screen bg-gray-100 flex items-center justify-center p-0 md:p-4 font-sans">
@@ -39,18 +42,11 @@ export default function App() {
         {/* Top Header */}
         <header className="px-4 py-2 flex items-center justify-between border-b border-gray-100">
           <div className="flex items-center gap-1">
-            <div className="w-6 h-6 bg-red-600 rounded-sm flex items-center justify-center shrink-0">
-              <Home size={14} className="text-white" />
-            </div>
             <img 
-              src="https://phapluatxahoi.kinhtedothi.vn/images/logo.png" 
+              src={LOGO_URL} 
               alt="Logo Pháp luật và Xã hội" 
-              className="h-6 object-contain"
+              className="h-7 object-contain"
               referrerPolicy="no-referrer"
-              onError={(e) => {
-                // Fallback if the direct link fails
-                (e.target as HTMLImageElement).src = "https://picsum.photos/seed/plxh-logo/150/40";
-              }}
             />
           </div>
           <div className="flex items-center gap-3 text-gray-600">
@@ -78,9 +74,9 @@ export default function App() {
             <div className="flex justify-between items-start mb-2">
               <div className="flex flex-col gap-1">
                 <img 
-                  src="https://phapluatxahoi.kinhtedothi.vn/images/logo.png" 
+                  src={LOGO_URL} 
                   alt="Logo Pháp luật và Xã hội" 
-                  className="h-12 object-contain self-start"
+                  className="h-14 object-contain self-start"
                   referrerPolicy="no-referrer"
                 />
                 <div className="flex flex-col">
