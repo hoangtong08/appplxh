@@ -1,0 +1,5 @@
+{
+  "name": "LegalNews AI Analyzer",
+  "description": "Ứng dụng phân tích hình ảnh tin tức và văn bản pháp luật, tự động trích xuất tiêu đề, tóm tắt nội dung và nhận diện các chuyên mục quan trọng.",
+  "requestFramePermissions": []
+}
